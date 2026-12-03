@@ -1,0 +1,17 @@
+[
+  {
+    "name": "list_orders",
+    "description": "List orders. Use when the user wants to see orders. Do not use it to read one order; use get_order for that.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "limit": {
+          "type": "integer"
+        },
+        "cursor": {
+          "type": "string"
+        }
+      }
+    }
+  }
+]

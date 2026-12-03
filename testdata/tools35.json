@@ -1,0 +1,424 @@
+{
+  "tools": [
+    {
+      "name": "create_order",
+      "description": "Create a order. Use when the user asks to create a order. Do not use it for other objects.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    {
+      "name": "get_order",
+      "description": "Get a order. Use when the user asks to get a order. Do not use it for other objects.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    {
+      "name": "update_order",
+      "description": "Update a order. Use when the user asks to update a order. Do not use it for other objects.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    {
+      "name": "delete_order",
+      "description": "Delete a order. Use when the user asks to delete a order. Do not use it for other objects.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    {
+      "name": "list_order",
+      "description": "List a order. Use when the user asks to list a order. Do not use it for other objects.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    {
+      "name": "create_customer",
+      "description": "Create a customer. Use when the user asks to create a customer. Do not use it for other objects.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    {
+      "name": "get_customer",
+      "description": "Get a customer. Use when the user asks to get a customer. Do not use it for other objects.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    {
+      "name": "update_customer",
+      "description": "Update a customer. Use when the user asks to update a customer. Do not use it for other objects.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    {
+      "name": "delete_customer",
+      "description": "Delete a customer. Use when the user asks to delete a customer. Do not use it for other objects.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    {
+      "name": "list_customer",
+      "description": "List a customer. Use when the user asks to list a customer. Do not use it for other objects.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    {
+      "name": "create_invoice",
+      "description": "Create a invoice. Use when the user asks to create a invoice. Do not use it for other objects.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    {
+      "name": "get_invoice",
+      "description": "Get a invoice. Use when the user asks to get a invoice. Do not use it for other objects.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    {
+      "name": "update_invoice",
+      "description": "Update a invoice. Use when the user asks to update a invoice. Do not use it for other objects.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    {
+      "name": "delete_invoice",
+      "description": "Delete a invoice. Use when the user asks to delete a invoice. Do not use it for other objects.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    {
+      "name": "list_invoice",
+      "description": "List a invoice. Use when the user asks to list a invoice. Do not use it for other objects.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    {
+      "name": "create_product",
+      "description": "Create a product. Use when the user asks to create a product. Do not use it for other objects.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    {
+      "name": "get_product",
+      "description": "Get a product. Use when the user asks to get a product. Do not use it for other objects.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    {
+      "name": "update_product",
+      "description": "Update a product. Use when the user asks to update a product. Do not use it for other objects.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    {
+      "name": "delete_product",
+      "description": "Delete a product. Use when the user asks to delete a product. Do not use it for other objects.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    {
+      "name": "list_product",
+      "description": "List a product. Use when the user asks to list a product. Do not use it for other objects.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    {
+      "name": "create_shipment",
+      "description": "Create a shipment. Use when the user asks to create a shipment. Do not use it for other objects.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    {
+      "name": "get_shipment",
+      "description": "Get a shipment. Use when the user asks to get a shipment. Do not use it for other objects.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    {
+      "name": "update_shipment",
+      "description": "Update a shipment. Use when the user asks to update a shipment. Do not use it for other objects.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    {
+      "name": "delete_shipment",
+      "description": "Delete a shipment. Use when the user asks to delete a shipment. Do not use it for other objects.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    {
+      "name": "list_shipment",
+      "description": "List a shipment. Use when the user asks to list a shipment. Do not use it for other objects.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    {
+      "name": "create_ticket",
+      "description": "Create a ticket. Use when the user asks to create a ticket. Do not use it for other objects.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    {
+      "name": "get_ticket",
+      "description": "Get a ticket. Use when the user asks to get a ticket. Do not use it for other objects.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    {
+      "name": "update_ticket",
+      "description": "Update a ticket. Use when the user asks to update a ticket. Do not use it for other objects.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    {
+      "name": "delete_ticket",
+      "description": "Delete a ticket. Use when the user asks to delete a ticket. Do not use it for other objects.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    {
+      "name": "list_ticket",
+      "description": "List a ticket. Use when the user asks to list a ticket. Do not use it for other objects.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    {
+      "name": "create_coupon",
+      "description": "Create a coupon. Use when the user asks to create a coupon. Do not use it for other objects.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    {
+      "name": "get_coupon",
+      "description": "Get a coupon. Use when the user asks to get a coupon. Do not use it for other objects.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    {
+      "name": "update_coupon",
+      "description": "Update a coupon. Use when the user asks to update a coupon. Do not use it for other objects.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    {
+      "name": "delete_coupon",
+      "description": "Delete a coupon. Use when the user asks to delete a coupon. Do not use it for other objects.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    {
+      "name": "list_coupon",
+      "description": "List a coupon. Use when the user asks to list a coupon. Do not use it for other objects.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  ]
+}

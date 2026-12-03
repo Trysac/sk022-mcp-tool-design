@@ -1,0 +1,126 @@
+{
+  "tools": [
+    {
+      "name": "search_orders",
+      "description": "Search orders by customer, status or date. Use when the user asks which orders match some criteria. Do not use it to read one order; use get_order for that.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "customer": {
+            "type": "string"
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "open",
+              "paid",
+              "shipped"
+            ]
+          },
+          "limit": {
+            "type": "integer"
+          },
+          "cursor": {
+            "type": "string"
+          }
+        }
+      },
+      "errorExamples": [
+        "Unknown status 'opn': expected one of open, paid, shipped. Retry with a valid status."
+      ]
+    },
+    {
+      "name": "get_order",
+      "description": "Read one order by id. Use when the user names an order id. Do not use it to search; use search_orders instead.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "id"
+        ]
+      },
+      "errorExamples": [
+        "Order 123 not found because the id does not exist. Check the id with search_orders and retry."
+      ]
+    },
+    {
+      "name": "manage_customer",
+      "description": "Create, update or delete a customer. Use when the user wants to change customer records. Not for reading customers; use search_customers.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "action": {
+            "type": "string",
+            "enum": [
+              "create",
+              "update",
+              "delete"
+            ]
+          },
+          "id": {
+            "type": "string"
+          },
+          "email": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    {
+      "name": "search_customers",
+      "description": "Search customers by name or email. Use when the user looks for a customer. Do not use it to modify customers.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string"
+          },
+          "limit": {
+            "type": "integer"
+          },
+          "cursor": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    {
+      "name": "export_report",
+      "description": "Export a sales report as a file. Use when the user asks for a downloadable report. Not for browsing orders.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "format": {
+            "type": "string",
+            "enum": [
+              "csv",
+              "pdf"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "name": "refund_order",
+      "description": "Refund a paid order. Use when the user asks to return money for an order. Do not use it for cancelled unpaid orders.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "reason": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "id"
+        ]
+      }
+    }
+  ]
+}

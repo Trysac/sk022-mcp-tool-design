@@ -1,0 +1,14 @@
+[
+  {
+    "name": "get_data",
+    "description": "Gets data.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "q": {
+          "type": "string"
+        }
+      }
+    }
+  }
+]

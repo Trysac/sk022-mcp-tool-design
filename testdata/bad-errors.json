@@ -1,0 +1,23 @@
+[
+  {
+    "name": "refund_order",
+    "description": "Refund a paid order. Use when the user asks to return money. Do not use it for unpaid orders.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "id"
+      ]
+    },
+    "errorExamples": [
+      "Error",
+      "Request failed",
+      "Something went wrong",
+      "Order 9 not found because it does not exist. Check the id with search_orders and retry."
+    ]
+  }
+]

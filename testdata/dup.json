@@ -1,0 +1,50 @@
+[
+  {
+    "name": "create_issue",
+    "description": "Create an issue. Use when the user wants to create an issue. Do not use it for pull requests.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string"
+        }
+      }
+    }
+  },
+  {
+    "name": "get_issue",
+    "description": "Get an issue. Use when the user wants to get an issue. Do not use it for pull requests.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string"
+        }
+      }
+    }
+  },
+  {
+    "name": "update_issue",
+    "description": "Update an issue. Use when the user wants to update an issue. Do not use it for pull requests.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string"
+        }
+      }
+    }
+  },
+  {
+    "name": "delete_issue",
+    "description": "Delete an issue. Use when the user wants to delete an issue. Do not use it for pull requests.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string"
+        }
+      }
+    }
+  }
+]
