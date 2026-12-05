@@ -1,6 +1,8 @@
 ---
 name: mcp-tool-design
 description: "Review and design MCP tools for agents: granularity, names, input schemas, agent-friendly errors, pagination, and consolidating servers with too many tools. Use when designing or auditing an MCP server's tool surface."
+metadata:
+  version: "1.0.0"
 ---
 
 # MCP Tool Design
@@ -13,6 +15,14 @@ An agent chooses tools from their names and descriptions and pays tokens for eve
 - "I have 40 tools and the agent picks the wrong one."
 - "How should I name and describe this tool?"
 - "Write error messages an agent can recover from."
+
+## When NOT to use
+
+- Security review of an MCP server or client config (tool poisoning, tokens, SSRF): use mcp-security-review.
+- Checking the context cost of installed MCP tool definitions: use skill-context-budget.
+- Designing REST or GraphQL APIs for human developers: this skill targets agent-facing tool surfaces; use api-breaking-change-policy for API evolution.
+- Minified JSON tool lists with the lite script: it is a line-based check of pretty-printed JSON.
+- Implementing the server code: the skill reviews names, schemas and errors; it does not generate server code.
 
 ## Flow
 
